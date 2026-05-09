@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Capito AI Tools</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      content: ["./**/*.{html,js}"],
+      theme: {
+        extend: {}
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-black text-white">
+
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center p-6 border-b border-gray-800">
+    <h1 class="text-3xl font-bold text-blue-500">Capito AI Tools</h1>
+    <div class="space-x-6">
+      <a href="#" class="hover:text-blue-400 transition-colors">Home</a>
+      <a href="#" class="hover:text-blue-400 transition-colors">Tools</a>
+      <a href="#" class="hover:text-blue-400 transition-colors">Prompts</a>
+      <a href="#" class="hover:text-blue-400 transition-colors">Tutorials</a>
+      <a href="#" class="hover:text-blue-400 transition-colors">Blog</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="text-center py-20 px-6">
+    <h2 class="text-5xl font-bold mb-4">
+      Discover the Best <span class="text-blue-500">AI Tools</span> in Minutes 🚀
+    </h2>
+    <p class="text-gray-300 text-lg mb-8 max-w-2xl mx-auto">
+      Find free AI tools, tutorials, and prompts to work smarter.
+    </p>
+
+    <div class="space-x-4">
+      <button class="bg-blue-600 hover:bg-blue-700 px-8 py-3 rounded-xl font-medium transition-colors">
+        Explore Tools
+      </button>
+      <button class="border border-blue-500 hover:bg-blue-600 hover:border-blue-600 px-8 py-3 rounded-xl font-medium transition-colors">
+        Get Free Prompts
+      </button>
+    </div>
+  </section>
+
+  <!-- Search -->
+  <section class="max-w-5xl mx-auto px-6 mb-20">
+    <input 
+      type="text"
+      placeholder="Search AI tools..."
+      class="w-full bg-gray-900 border border-gray-700 focus:border-blue-500 p-5 rounded-2xl text-white text-lg outline-none transition-colors"
+    />
+  </section>
+
+  <!-- Categories -->
+  <section class="max-w-7xl mx-auto px-6 mb-20">
+    <h3 class="text-3xl font-bold mb-8">Featured Categories</h3>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-gray-900 p-6 rounded-2xl hover:bg-gray-800 transition-colors">📝 Writing AI</div>
+      <div class="bg-gray-900 p-6 rounded-2xl hover:bg-gray-800 transition-colors">🎥 Video AI</div>
+      <div class="bg-gray-900 p-6 rounded-2xl hover:bg-gray-800 transition-colors">🎨 Design AI</div>
+      <div class="bg-gray-900 p-6 rounded-2xl hover:bg-gray-800 transition-colors">📚 Student AI</div>
+      <div class="bg-gray-900 p-6 rounded-2xl hover:bg-gray-800 transition-colors">💼 Business AI</div>
+      <div class="bg-gray-900 p-6 rounded-2xl hover:bg-gray-800 transition-colors">💰 Money-making AI</div>
+    </div>
+  </section>
+
+  <!-- Top Tools -->
+  <section class="max-w-7xl mx-auto px-6 mb-20">
+    <h3 class="text-3xl font-bold mb-8">Top AI Tools This Week</h3>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-gray-900 p-6 rounded-2xl hover:bg-gray-800 transition-colors">
+        <h4 class="text-xl font-bold text-blue-400">ChatGPT</h4>
+        <p class="text-gray-400 mt-2">Best for writing & brainstorming</p>
+      </div>
+
+      <div class="bg-gray-900 p-6 rounded-2xl hover:bg-gray-800 transition-colors">
+        <h4 class="text-xl font-bold text-blue-400">Canva</h4>
+        <p class="text-gray-400 mt-2">Best for design</p>
+      </div>
+
+      <div class="bg-gray-900 p-6 rounded-2xl hover:bg-gray-800 transition-colors">
+        <h4 class="text-xl font-bold text-blue-400">CapCut</h4>
+        <p class="text-gray-400 mt-2">Best for editing</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Prompt Library -->
+  <section class="max-w-7xl mx-auto px-6 mb-20">
+    <h3 class="text-3xl font-bold mb-8">Free Prompt Library</h3>
+
+    <ul class="space-y-4 text-gray-300">
+      <li class="flex items-center gap-3">✔ Write a business plan</li>
+      <li class="flex items-center gap-3">✔ Generate TikTok ideas</li>
+      <li class="flex items-center gap-3">✔ Study notes summary</li>
+    </ul>
+  </section>
+
+  <!-- Tutorials -->
+  <section class="max-w-7xl mx-auto px-6 mb-20">
+    <h3 class="text-3xl font-bold mb-8">Latest Tutorials</h3>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-gray-900 p-6 rounded-2xl hover:bg-gray-800 transition-colors">How to use ChatGPT</div>
+      <div class="bg-gray-900 p-6 rounded-2xl hover:bg-gray-800 transition-colors">Best Canva tricks</div>
+      <div class="bg-gray-900 p-6 rounded-2xl hover:bg-gray-800 transition-colors">CapCut beginner guide</div>
+    </div>
+  </section>
+
+  <!-- Email Signup -->
+  <section class="max-w-7xl mx-auto text-center px-6 py-20 bg-gray-900 rounded-3xl mx-6">
+    <h3 class="text-3xl font-bold mb-4">
+      Get Free Weekly AI Tools
+    </h3>
+    <p class="text-gray-400 mb-8">Stay updated with the latest AI tools and prompts</p>
+
+    <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+      <input 
+        type="email"
+        placeholder="Enter your email"
+        class="bg-gray-800 border border-gray-700 focus:border-blue-500 p-4 rounded-2xl text-white w-full max-w-sm outline-none transition-colors"
+      />
+      <button class="bg-blue-600 hover:bg-blue-700 px-10 py-4 rounded-2xl font-medium transition-colors whitespace-nowrap">
+        Subscribe
+      </button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-12 border-t border-gray-800 mt-10">
+    <p class="text-lg">© 2026 Capito AI Tools</p>
+    <p class="text-gray-400 mt-2">
+      About | Contact | Privacy | TikTok | Instagram | YouTube
+    </p>
+  </footer>
+
+</body>
+</html>
